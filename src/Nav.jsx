@@ -1,6 +1,13 @@
 import Hamburger from "./Hamburger"
+import { useState } from 'react';
 
 export default function Nav() {
+    const [hamburgerOpen, setHamburgerOpen] = useState(false);
+
+    const toggleHamburger = () =>{
+        setHamburgerOpen(!hamburgerOpen)
+    }
+
     return(
         <div>
             <div className="navigation">
@@ -10,13 +17,13 @@ export default function Nav() {
                     <li>Offerings</li> 
                 </ul>
                 
-                <div className="hamburger">
+                <div className="hamburger" onClick={toggleHamburger}>
                     <Hamburger />
                 </div>
 
             </div>
 
-            <style jsx>{`
+            <style>{`
                 .hamburger{
                     display: none;
                 }
@@ -24,7 +31,8 @@ export default function Nav() {
                 @media (max-width: 767px){
                 
                     .hamburger{
-                        display:fixed;
+                        display:flex;
+                        position:fixed;
                         padding-top: 10px;
                         margin-left: 10px;
                         z-index: 10;
@@ -39,7 +47,7 @@ export default function Nav() {
                 }
 
                 .navigation ul{
-                    display:flex;
+                    display: ${hamburgerOpen ? 'inline' : 'none'};
                     flex-wrap:wrap;
                     float: right;
                     margin: 20 0px; 
