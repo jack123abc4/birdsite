@@ -4,6 +4,8 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import TestComp from "./TestComp.jsx"
 import MainCarousel from './MainCarousel.jsx'
+import Nav from './Nav.jsx'
+
 import './App.css'
 
 
@@ -13,6 +15,7 @@ function App() {
   return (
     <>
         <div className="App">
+            <Nav />
            <MainCarousel />
             
         </div>
