@@ -17,7 +17,19 @@ export default function Nav() {
             </div>
 
             <style jsx>{`
+                .hamburger{
+                    display: none;
+                }
 
+                @media (max-width: 767px){
+                
+                    .hamburger{
+                        display:fixed;
+                        padding-top: 10px;
+                        margin-left: 10px;
+                        z-index: 10;
+                    }
+                }
                 
 
                 .navigation{
