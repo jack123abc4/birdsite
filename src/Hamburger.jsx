@@ -1,4 +1,7 @@
-export default function Hamburger(){
+export default function Hamburger({isOpen}){
+    const xOffset = 0;
+    const yOffset = 0;
+
     return(
         <>
             <div className="hamburger">
@@ -24,6 +27,18 @@ export default function Hamburger(){
                     background-color: black;
                     transform-origin: 1px;
                     transition: all 0.3s linear;                
+                }
+
+                .burger1{
+                    transform: ${ isOpen ? 'rotate(45deg) translateY(-5px)' : 'rotate(0)'};
+                }
+
+                .burger2{
+                    transform: ${ isOpen ? 'translateX(100%)' : 'translateX(0)'};
+                    opacity: ${ isOpen ? 0 : 1};
+                }
+                .burger3{
+                    transform: ${isOpen ? 'rotate(-45deg) translateX(0px) translateY(5px) ' : 'rotate(0)'};
                 }
             `}</style>
         </>
