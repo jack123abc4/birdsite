@@ -19,6 +19,6 @@
     "jsx": "react-jsx",
     "types": ["node"]
   },
-  "include": ["src"],
+  "include": ["src", "index.mjs"],
   "references": [{ "path": "./tsconfig.node.json" }]
 }
