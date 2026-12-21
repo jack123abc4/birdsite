@@ -2,20 +2,23 @@ import { useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
-import MainCarousel from './MainCarousel.jsx'
-import Nav from './Nav.jsx'
+import MainCarousel from './Components/MainCarousel.jsx'
+import Nav from './Components/Nav.jsx'
+import NavCopy from './Components/NavCopy.jsx'
 
-import './App.css'
+
+import './App.css';
 
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <>
         <div className="App">
-            <Nav />
-           <MainCarousel />
+            <NavCopy />
+           <MainCarousel/>
+            <div>
+
+            </div>
             
         </div>
       

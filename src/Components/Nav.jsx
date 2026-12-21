@@ -22,6 +22,7 @@ export default function Nav() {
     return(
         <div>
             <div className="navigation">
+                <h3 id="burnsite">BURNSITE</h3>
                 <ul id="navlist" className="slide-in-left">
                     <li>Home</li>
                     <li>About</li>
@@ -38,18 +39,20 @@ export default function Nav() {
                 .hamburger{
                     display: none;
                 }
-
+                
                 .navigation{
                     width: 100%;
                     height: 50px;
-                    background-color:slateblue;
+                    background-color: #000000;
+                    color: #D9DCD6;
                 }
 
+                
                 .navigation ul{
                     display: flex;
                     flex-wrap:wrap;
                     float: right;
-                    margin: 20 0px; 
+                    margin: 10px 0 0 0; 
                     padding: 0 25px;
                 }
 
