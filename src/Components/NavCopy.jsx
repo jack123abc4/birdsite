@@ -12,18 +12,18 @@ function NavCopy() {
         
         
         <Nav className="me-auto">
-            <Nav.Link href="#home">Home</Nav.Link>
-            <Nav.Link href="#about">About</Nav.Link>
+            <Nav.Link href="/">Home</Nav.Link>
+            <Nav.Link href="/about">About</Nav.Link>
             <NavDropdown title="Offerings" id="basic-nav-dropdown">
-                <NavDropdown.Item href="#hosts">For Events</NavDropdown.Item>
-                <NavDropdown.Item href="#artists">For Artists</NavDropdown.Item>
+                <NavDropdown.Item href="/hosts">For Events</NavDropdown.Item>
+                <NavDropdown.Item href="/artists">For Artists</NavDropdown.Item>
                 <NavDropdown.Divider />
                 <NavDropdown.Item href="#action/3.4">
                     Separated link
                 </NavDropdown.Item>
             </NavDropdown>
-            <Nav.Link href="#gallery">Gallery</Nav.Link>
-            <Nav.Link href="#contactus">Contact Us</Nav.Link>
+            <Nav.Link href="/gallery">Gallery</Nav.Link>
+            <Nav.Link href="/contactus">Contact Us</Nav.Link>
             
         </Nav>
             

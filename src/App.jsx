@@ -1,10 +1,9 @@
 import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import MainCarousel from './Components/MainCarousel.jsx'
-import Nav from './Components/Nav.jsx'
-import NavCopy from './Components/NavCopy.jsx'
+import { BrowserRouter, Routes, Route, Link, Navigate } from 'react-router';
+
+
+import Home from './Routes/Home.jsx'
+import About from './Routes/About.jsx'
 
 
 import './App.css';
@@ -12,21 +11,15 @@ import './App.css';
 
 function App() {
   return (
-    <>
+    <BrowserRouter>
         <div className="App">
-            <NavCopy />
-           <MainCarousel/>
-            <div>
-
-            </div>
-            
+            <Routes>
+                <Route path="/" element={<Home />} />
+                <Route path="/about" element={<About />} />
+                <Route path="*" element={<Navigate to="/" replace />} />
+            </Routes>
         </div>
-      
-  
-       
-
-       
-    </>
+    </BrowserRouter>
   )
 }
 
