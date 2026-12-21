@@ -28,7 +28,6 @@ export default function MainCarousel() {
             </Carousel.Caption>
         </Carousel.Item>
     );
-    console.log(imageMap);
 
 
     
