@@ -1,10 +1,10 @@
-import NavCopy from '../Components/NavCopy.jsx'
+import MainNav from '../Components/MainNav.jsx'
 
 
 export default function About() {
     return (
         <>
-        <NavCopy />
+        <MainNav />
         <h1>About</h1>
         </>
     )   

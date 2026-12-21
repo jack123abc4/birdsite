@@ -1,4 +1,4 @@
-import NavCopy from '../Components/NavCopy.jsx'
+import MainNav from '../Components/MainNav.jsx'
 
 
 
@@ -7,7 +7,7 @@ import NavCopy from '../Components/NavCopy.jsx'
 export default function ContactUs() {
     return (
         <>
-        <NavCopy />
+        <MainNav />
         <h1>Contact Us</h1>
         </>
     )   

@@ -1,11 +1,12 @@
-import NavCopy from '../Components/NavCopy.jsx'
-
+import MainNav from '../Components/MainNav.jsx'
+import MainCarousel from '../Components/MainCarousel.jsx'
 
 export default function Gallery() {
     return (
         <>
-        <NavCopy />
+        <MainNav />
         <h1>Gallery</h1>
+        <MainCarousel/>
         </>
     )   
 }

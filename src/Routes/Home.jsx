@@ -1,13 +1,13 @@
-import MainCarousel from '../Components/MainCarousel.jsx'
-import NavCopy from '../Components/NavCopy.jsx'
+import MainNav from '../Components/MainNav.jsx'
 
 
 
 export default function Home() {
     return(
         <>
-        <NavCopy />
-        <MainCarousel/>
+        <MainNav />
+        <h1>Home</h1>
+        
         </>
     )
 }
