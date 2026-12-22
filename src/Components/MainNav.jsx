@@ -24,24 +24,12 @@ function MainNav() {
     }
     return (
         <Navbar className="navbar navbar-expand-lg bs-secondary-bg-subtle" data-bs-theme="dark" style={{'backgroundColor':'black'}}>
-        <Container>
-            <div className="navigation">
-                <ul id="navlist" className="slide-in-left" style={{display:'none'}}>
-                    <li>Home</li>
-                    <li>About</li>
-                    <li>Offerings</li> 
-                </ul>
-                
-                <div className="hamburger" onClick={toggleHamburger}>
-                    <Hamburger isOpen={hamburgerOpen}/>
-                </div>
-
-            </div>
+        <Container id="brand-container" expand="xl">
+            
             <Navbar.Brand href="/">BURNSITE</Navbar.Brand>
-            
-            
-            
-            <Nav className="me-auto" style={{color:'white'}}>
+        </Container>
+        <Container id="nav-links-container" expand="lg">
+            <Nav id="nav-links" className="me-auto justify-content-end" style={{color:'white', width:'100%'}}>
                 <Nav.Link href="/">Home</Nav.Link>
                 <Nav.Link href="/about">About</Nav.Link>
                 <Nav.Link href="/services">Services</Nav.Link>
@@ -49,9 +37,13 @@ function MainNav() {
                 <Nav.Link href="/contactus">Contact</Nav.Link>
                 
             </Nav>
+        </Container>
+            
+            
+           
                 
             
-        </Container>
+        
         <style>{`
                     .hamburger{
                         display: none;
@@ -77,13 +69,17 @@ function MainNav() {
                         padding-right: 10px;
                     }
                     
-                    Nav{
-                    display: block;
+                    #nav-links{
+                        
                     }
+                    
 
                     @media (max-width: 767px){
-                        Nav{
-                        display: none;
+                        #nav-links{
+                            display: none;
+                        }
+                        #nav-links-collapse{
+                            display: block;
                         }
 
                         .hamburger{
