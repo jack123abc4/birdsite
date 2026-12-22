@@ -1,4 +1,4 @@
-import MainNav from '../Components/MainNav.jsx'
+import MainNav from '../components/MainNav.jsx'
 
 
 

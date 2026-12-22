@@ -1,11 +1,11 @@
 import { useState } from 'react'
 import { BrowserRouter, Routes, Route, Link, Navigate } from 'react-router';
 // import { Home, About, ContactUs, Gallery }  from './Routes'
-import Home from './Routes/Home';
-import About from './Routes/About';
-import Services from './Routes/Services';
-import Gallery from './Routes/Gallery';
-import ContactUs from './Routes/ContactUs';
+import Home from './routes/Home';
+import About from './routes/About';
+import Services from './routes/Services';
+import Gallery from './routes/Gallery';
+import ContactUs from './routes/ContactUs';
 
 
 

@@ -1,5 +1,5 @@
-import MainNav from '../Components/MainNav.jsx'
-import ExampleHero from '../Components/ExampleHero.jsx'
+import MainNav from '../components/MainNav.jsx'
+import MainHero from '../components/MainHero.jsx'
 
 
 
@@ -7,7 +7,7 @@ export default function Home() {
     return(
         <>
         <MainNav />
-        <ExampleHero />
+        <MainHero />
         
         </>
     )

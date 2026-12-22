@@ -1,5 +1,5 @@
-import MainNav from '../Components/MainNav.jsx'
-import MainCarousel from '../Components/MainCarousel.jsx'
+import MainNav from '../components/MainNav.jsx'
+import MainCarousel from '../components/MainCarousel.jsx'
 
 export default function Gallery() {
     return (

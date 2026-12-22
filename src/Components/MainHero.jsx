@@ -6,7 +6,7 @@ import heroBg from '../assets/carouselPhotos/mountainlodge2.jpg';
 console.log(heroBg);
 
 
-const ExampleHero = () => {
+const MainHero = () => {
     return (
         <div>
             <HeroSection className="light hero">
@@ -23,7 +23,7 @@ const ExampleHero = () => {
     );
 }
 
-export default ExampleHero;
+export default MainHero;
 
 const HeroSection = styled.section`
   background: linear-gradient(to bottom, #0a0c2c80 3rem, transparent 10rem),
