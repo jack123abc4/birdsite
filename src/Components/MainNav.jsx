@@ -29,14 +29,17 @@ function MainNav() {
             <Navbar.Brand href="/">BURNSITE</Navbar.Brand>
         </Container>
         <Container id="nav-links-container" expand="lg">
-            <Nav id="nav-links" className="me-auto justify-content-end" style={{color:'white', width:'100%'}}>
-                <Nav.Link href="/">Home</Nav.Link>
-                <Nav.Link href="/about">About</Nav.Link>
-                <Nav.Link href="/services">Services</Nav.Link>
-                <Nav.Link href="/gallery">Gallery</Nav.Link>
-                <Nav.Link href="/contactus">Contact</Nav.Link>
-                
-            </Nav>
+            <Navbar.Toggle aria-controls="basic-navbar-nav" />
+            <Navbar.Collapse id="basic-navbar-nav">
+                <Nav id="nav-links" className="me-auto justify-content-end" style={{color:'white', width:'100%'}}>
+                    <Nav.Link href="/">Home</Nav.Link>
+                    <Nav.Link href="/about">About</Nav.Link>
+                    <Nav.Link href="/services">Services</Nav.Link>
+                    <Nav.Link href="/gallery">Gallery</Nav.Link>
+                    <Nav.Link href="/contactus">Contact</Nav.Link>
+                    
+                </Nav>
+            </Navbar.Collapse>
         </Container>
             
             
