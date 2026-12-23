@@ -5,7 +5,7 @@ export default function ContactUs() {
     return (
         <>
         <MainNav />
-        <h1>Contact Us</h1>
+        <h1>Contact Us!</h1>
         </>
     )   
 }
