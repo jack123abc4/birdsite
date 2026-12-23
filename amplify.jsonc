@@ -2,10 +2,10 @@
   "name": "birdsite",
   "routes": {
     {
-        "source": "</^[^.]+$|\\.(?!(css|gif|ico|jpg|js|png|txt|svg|woff|woff2|ttf|map|json|webp)$)([^.]+$)/>",
-        "target": "/index.html",
-        "status": "200",
-        "condition": null
+        "</^[^.]+$|\\.(?!(css|gif|ico|jpg|js|png|txt|svg|woff|woff2|ttf|map|json|webp)$)([^.]+$)/>": {
+            "status" : "200",
+            "to" : "/index.html"
+        }
     }
   }
 }
