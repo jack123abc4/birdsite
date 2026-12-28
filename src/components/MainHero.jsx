@@ -13,10 +13,14 @@ const MainHero = () => {
                 <div className="heroInner">
                     <span>
                         <h1>Event production done right</h1>
-                        <a href="/Services" className="btn btn-light">
+                        
+                    </span>
+                    <span className="our-services-span">
+                        <a href="/Services" className="btn btn-light our-services-btn">
                             Our Services
                         </a>
                     </span>
+                        
                 </div>
             </HeroSection>
         </div>
@@ -47,9 +51,15 @@ const HeroSection = styled.section`
     line-height: 1.2;
     margin-bottom: 1.5rem;
   }
+  .our-services-span {
+    width: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
   @media (max-width: 576px) {
     background: linear-gradient(to bottom, #0a0c2c80 3rem, transparent),
-      url(https://images.pexels.com/photos/133325/pexels-photo-133325.jpeg?auto=compress&cs=tinysrgb&w=800&h=750&dpr=1);
+      url(${heroBg});
     background-position: center, bottom left;
     background-size: cover, cover;
     align-items: flex-start;
