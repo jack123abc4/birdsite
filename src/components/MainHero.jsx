@@ -3,7 +3,7 @@ import React from "react";
 import styled from "styled-components";
 import heroBg from '../assets/carouselPhotos/mountainlodge2.jpg';
 
-console.log(heroBg);
+
 
 
 const MainHero = () => {

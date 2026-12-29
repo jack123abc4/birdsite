@@ -61,11 +61,12 @@ export default function Services() {
                 </li>
             </ul>
             <div class="tab-content" id="pills-tabContent">
-            <div class="tab-pane fade show active" id="pills-event-production" role="tabpanel" aria-labelledby="pills-home-tab">Eventprod eventprod EVENTPROD</div>
-            <div class="tab-pane fade" id="pills-audio-consultation" role="tabpanel" aria-labelledby="pills-profile-tab">Audioconsult audioconsult AUDIOCONSULT</div>
-            <div class="tab-pane fade" id="pills-our-backline" role="tabpanel" aria-labelledby="pills-contact-tab">Ourback ourback OURBACK</div>
-            </div>
+            <div class="tab-pane fade show active" id="pills-event-production" role="tabpanel" aria-labelledby="pills-event-productiion-tab">Eventprod eventprod EVENTPROD</div>
+            <div class="tab-pane fade" id="pills-audio-consultation" role="tabpanel" aria-labelledby="pills-audio-consultation-tab">Audioconsult audioconsult AUDIOCONSULT</div>
+            <div class="tab-pane fade" id="pills-our-backline" role="tabpanel" aria-labelledby="pills-our-backline-tab">Ourback ourback OURBACK</div>
+            
             <div class="tab-pane fade" id="pills-talent-booking" role="tabpanel" aria-labelledby="pills-talent-booking-tab">Talentbook talentbook TALENTBOOK</div>
+            </div>
         </div>
         </>
     )   
