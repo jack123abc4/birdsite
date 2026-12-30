@@ -1,6 +1,3 @@
-
-import React from "react";
-import styled from "styled-components";
 import heroBg from '../assets/carouselPhotos/apresNovaAlibi3.jpg';
 
 

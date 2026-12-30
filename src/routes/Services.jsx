@@ -1,5 +1,7 @@
 import MainNav from '../components/MainNav.jsx';
 import ServicesEventProduction from '../components/ServicesEventProduction.jsx';
+import ServicesAudioConsultation from '../components/ServicesAudioConsultation.jsx';
+import ServicesOurBackline from '../components/ServicesOurBackline.jsx';
 import Tab from 'bootstrap/js/dist/tab';
 
 
@@ -32,8 +34,12 @@ export default function Services() {
             <div class="tab-pane fade show active" id="pills-event-production" role="tabpanel" aria-labelledby="pills-event-productiion-tab">
                 <ServicesEventProduction />
             </div>
-            <div class="tab-pane fade" id="pills-audio-consultation" role="tabpanel" aria-labelledby="pills-audio-consultation-tab">Audioconsult audioconsult AUDIOCONSULT</div>
-            <div class="tab-pane fade" id="pills-our-backline" role="tabpanel" aria-labelledby="pills-our-backline-tab">Ourback ourback OURBACK</div>
+            <div class="tab-pane fade" id="pills-audio-consultation" role="tabpanel" aria-labelledby="pills-audio-consultation-tab">
+                <ServicesAudioConsultation />
+            </div>
+            <div class="tab-pane fade" id="pills-our-backline" role="tabpanel" aria-labelledby="pills-our-backline-tab">
+                <ServicesOurBackline />
+            </div>
             
             <div class="tab-pane fade" id="pills-talent-booking" role="tabpanel" aria-labelledby="pills-talent-booking-tab">Talentbook talentbook TALENTBOOK</div>
             </div>
