@@ -1,4 +1,4 @@
-import heroBg from '../assets/carouselPhotos/apresNovaAlibi3.jpg';
+import heroBg from '../assets/prodPhotos/apresNovaAlibi3.jpg';
 
 
 

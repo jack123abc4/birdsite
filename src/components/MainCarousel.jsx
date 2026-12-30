@@ -9,8 +9,8 @@ function PopulateImages() {
 }
 
 export default function MainCarousel() {
-    const IMAGE_FOLDER = '../assets/carouselPhotos/'
-    const imageModules = import.meta.glob(`../assets/carouselPhotos/*.{png,jpg,jpeg,webp,svg}`, {
+    const IMAGE_FOLDER = '../assets/prodPhotos/'
+    const imageModules = import.meta.glob(`../assets/prodPhotos/*.{png,jpg,jpeg,webp,svg}`, {
         eager: true,
         query: '?url',
         import: 'default',
