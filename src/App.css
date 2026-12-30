@@ -21,10 +21,12 @@ h1 {
 .servicesEventProductionContentDiv {
     display: flex;
     justify-content: space-evenly;
+    gap:20px;
 }
 
 .servicesEventProductionContent {
     display:flex;
+    flex: 1;
     flex-direction: column;
     margin:10px;
     padding:20px;
