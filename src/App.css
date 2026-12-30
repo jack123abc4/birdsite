@@ -20,7 +20,7 @@ h1 {
 
 .servicesEventProductionContentDiv {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-evenly;
 }
 
 .servicesEventProductionContent {
