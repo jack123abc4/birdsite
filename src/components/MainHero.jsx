@@ -1,7 +1,7 @@
 
 import React from "react";
 import styled from "styled-components";
-import heroBg from '../assets/prodPhotos/mountainlodge2.png';
+import heroBg from '../assets/prodPhotos/mountainLodge2.png';
 
 
 
