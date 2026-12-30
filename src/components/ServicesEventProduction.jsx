@@ -19,9 +19,7 @@ const ServicesEventProduction = () => {
                             Venues
                         </h3>
                         <p>
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean nec dictum ipsum. Mauris aliquet vitae enim a facilisis. Praesent tempus luctus magna nec aliquet. Phasellus maximus nec tortor sit amet tempor. Sed eu luctus eros. Duis cursus sem orci, in dignissim magna volutpat sed. Maecenas condimentum, massa quis iaculis rutrum, tortor lacus imperdiet magna, at rutrum erat enim a eros. Nulla vitae tristique est. Nulla facilisi. Vivamus quis velit non quam laoreet cursus ac id mi. Donec dictum, lorem vitae molestie ornare, mi libero tempor quam, nec imperdiet nisl lectus semper purus. Vivamus imperdiet, arcu non faucibus convallis, erat felis suscipit augue, vel mollis odio erat quis elit.
-
-                            Morbi nisi urna, porta nec venenatis at, porttitor vel turpis. Aenean vitae sollicitudin urna. Suspendisse ac sollicitudin arcu, a auctor orci. Morbi pellentesque non nunc non laoreet. Cras in condimentum turpis. Mauris ut libero et enim cursus mattis. Donec in hendrerit quam. Morbi condimentum tellus tincidunt, lobortis mauris tincidunt, pulvinar lectus. Pellentesque accumsan euismod sem in tempus.
+                            End-to-end production for live music. We handle your show from start to finish, so your artists can focus on performing and your audience can enjoy the night.
                         </p>
                     </div>
                     <div className="servicesContent servicesEventProductionContent px-3 py-2">
