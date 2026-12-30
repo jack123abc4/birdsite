@@ -20,12 +20,16 @@ h1 {
 
 .servicesEventProductionContentDiv {
     display: flex;
+    justify-content: space-around;
 }
 
 .servicesEventProductionContent {
+    display:flex;
+    flex-direction: column;
     margin:10px;
     padding:20px;
     font-size: 30px;
+    
 }
 
 
