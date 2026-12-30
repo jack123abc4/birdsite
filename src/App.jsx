@@ -3,7 +3,7 @@ import { BrowserRouter, Routes, Route, Link, Navigate } from 'react-router';
 // import { Home, About, ContactUs, Gallery }  from './Routes'
 import Home from './routes/Home';
 import About from './routes/About';
-import Services from './routes/Services2';
+import Services from './routes/Services';
 import Gallery from './routes/Gallery';
 import ContactUs from './routes/ContactUs';
 
