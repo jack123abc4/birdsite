@@ -1,5 +1,6 @@
 import MainNav from '../components/MainNav.jsx'
 import MainCarousel from '../components/MainCarousel.jsx'
+import MainGallery from '../components/MainGallery.jsx';
 
 
 

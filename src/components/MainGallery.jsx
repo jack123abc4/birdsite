@@ -19,23 +19,23 @@ export default function MainGallery() {
     return (
     <Gallery>
         <Item
-        original="https://placekitten.com/1024/768?image=1"
-        thumbnail="https://placekitten.com/80/60?image=1"
+        original="https://placehold.co/1024x768/orange/black?text=img1"
+        thumbnail="https://placehold.co/80x60/orange/black?text=img1"
         width="1024"
         height="768"
         >
         {({ ref, open }) => (
-            <img ref={ref} onClick={open} src="https://placekitten.com/80/60?image=1" />
+            <img ref={ref} onClick={open} src="https://placehold.co/80x60/orange/black?text=img1" />
         )}
         </Item>
         <Item
-        original="https://placekitten.com/1024/768?image=2"
-        thumbnail="https://placekitten.com/80/60?image=2"
+        original="https://placehold.co/1024x768/blue/white?text=img2"
+        thumbnail="https://placehold.co/80x60/blue/white?text=img2"
         width="1024"
         height="768"
         >
         {({ ref, open }) => (
-            <img ref={ref} onClick={open} src="https://placekitten.com/80/60?image=2" />
+            <img ref={ref} onClick={open} src="https://placehold.co/80x60/blue/white?text=img2" />
         )}
         </Item>
 
