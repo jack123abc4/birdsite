@@ -24,7 +24,7 @@ export default function Services() {
                     <button class="nav-link" id="pills-audio-consultation-tab" data-bs-toggle="pill" data-bs-target="#pills-audio-consultation" type="button" role="tab" aria-controls="pills-audio-consultation" aria-selected="false">Audio Consultation</button>
                 </li>
                 <li class="nav-item" role="presentation">
-                    <button class="nav-link" id="pills-our-backline-tab" data-bs-toggle="pill" data-bs-target="#pills-our-backline" type="button" role="tab" aria-controls="pills-our-backline" aria-selected="false">Our Backline</button>
+                    <button class="nav-link" id="pills-our-backline-tab" data-bs-toggle="pill" data-bs-target="#pills-our-backline" type="button" role="tab" aria-controls="pills-our-backline" aria-selected="false">Our Gear</button>
                 </li>
                 <li class="nav-item" role="presentation">
                     <button class="nav-link" id="pills-talent-booking-tab" data-bs-toggle="pill" data-bs-target="#pills-talent-booking" type="button" role="tab" aria-controls="pills-talent-booking" aria-selected="false">Talent Booking</button>

@@ -54,7 +54,7 @@ h1 {
     border-left: 2px solid gray;
 }
 
-.servicesEventProductionContent, .servicesAudioConsultationQuoteContent, .servicesOurBacklineListCol {
+.servicesEventProductionContent, .servicesAudioConsultationQuoteContent, .servicesOurBacklineListCol{
     display:flex;
     flex: 1;
     flex-direction: column;
@@ -64,9 +64,24 @@ h1 {
 }
 
 .servicesOurBacklineListCol div {
-    min-height:400px;
+    max-height:400px;
+    height:400px;
+    display:flex;
+    flex: 1;
+    flex-direction: column;
+
+
 }
 
+.servicesOurBacklineListCol img {
+    height:400px;
+    width:auto;
+}
+
+.servicesOurBacklineListCol ul {
+    list-style-type: none;
+    padding-left: 0;
+}
 
 .servicesIcon {
     width: 100%;
