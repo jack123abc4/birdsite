@@ -39,22 +39,22 @@ h1 {
     object-fit: cover;
 }
 
-.servicesEventProductionContent svg {
+.servicesEventProductionContent svg, .servicesAudioConsultationContent svg {
     margin: 30px;
 }
 
-.servicesEventProductionContentDiv, .servicesAudioConsultationQuoteDiv, .servicesOurBacklineListDiv  {
+.servicesEventProductionContentDiv, .servicesAudioConsultationContentDiv, .servicesAudioConsultationQuoteDiv, .servicesOurBacklineListDiv  {
     display: flex;
     justify-content: space-evenly;
     margin-top:20px;
     
 }
 
-.servicesEventProductionContent + .servicesEventProductionContent {
+.servicesEventProductionContent + .servicesEventProductionContent, .servicesAudioConsultationContent + .servicesAudioConsultationContent {
     border-left: 2px solid gray;
 }
 
-.servicesEventProductionContent, .servicesAudioConsultationQuoteContent, .servicesOurBacklineListCol{
+.servicesEventProductionContent, .servicesAudioConsultationContent, .servicesAudioConsultationQuoteContent, .servicesOurBacklineListCol{
     display:flex;
     flex: 1;
     flex-direction: column;
