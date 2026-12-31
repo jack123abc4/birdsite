@@ -1,7 +1,7 @@
 import DV12 from '../assets/gearPhotos/dv12.avif';
 import VS21 from '../assets/gearPhotos/vs21.avif';
 import CDJ3000 from '../assets/gearPhotos/CDJ-3000.webp';
-import DJMA9 from '../assets/gearPhotos/DJMA9.png';
+import DJMA9 from '../assets/gearPhotos/djma9.png';
 import QSCCP8 from '../assets/gearPhotos/qsc-cp8.png';
 
 
@@ -16,19 +16,19 @@ export default function ServicesOurBackline() {
             <div className="servicesOurBacklineListDiv">
                 <div className="servicesOurBacklineListCol">
                     <div className="servicesOurBacklineListCell">
-                        <img src={DV12} />
+                        <img src={DV12} alt="DV12-MK3 PA Head" />
                     </div>
                     <div>
-                        <img src={VS21} />
+                        <img src={VS21} alt="VS21-MK3 Powered Subwoofer"/>
                     </div>
                     <div>
-                        <img src={CDJ3000} />
+                        <img src={CDJ3000} alt="CDJ-3000 DJ Multi Player"/>
                     </div>
                     <div>
-                        <img src={DJMA9} />
+                        <img src={DJMA9} alt="DJM-A9 DJ Mixer"/>
                     </div>
                     <div>
-                        <img src={QSCCP8} />
+                        <img src={QSCCP8} alt="CP8 Powered Loudspeaker"/>
                     </div>
                 </div>
                 <div className="servicesOurBacklineListCol">
